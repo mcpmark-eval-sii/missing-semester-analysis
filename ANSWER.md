@@ -2,4 +2,7 @@
 
 The file modified most frequently is:
 
-`index.md`
+```text
+index.md
+```
+
